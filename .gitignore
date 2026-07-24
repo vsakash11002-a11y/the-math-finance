@@ -1,0 +1,10 @@
+# Generated build output — rebuilt in CI by .github/workflows/deploy.yml
+site/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+Thumbs.db

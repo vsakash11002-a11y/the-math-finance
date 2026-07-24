@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Finance Calculators That Show Their Working | Money Maths</title>
+<meta name="description" content="Eight free calculators — mortgage, overpayment, buy-to-let yield, investment, EMI, step-up SIP, car depreciation and a savings goal tracker. Every formula shown.">
+<link rel="canonical" href="https://example.com/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Free Finance Calculators That Show Their Working">
+<meta property="og:description" content="Mortgage, EMI, SIP, buy-to-let, depreciation and savings goal calculators. No sign-up, no tracking, every formula on the page.">
+<meta property="og:url" content="https://example.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F5C4A'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23fff' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "The Money Maths",
+   "url": "https://example.com/",
+   "inLanguage": "en-GB"
+  },
+  {
+   "@type": "ItemList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Mortgage Repayment Calculator",
+     "url": "https://example.com/mortgage-repayment-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Mortgage Overpayment Calculator",
+     "url": "https://example.com/mortgage-overpayment-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Buy-to-Let Rental Yield Calculator",
+     "url": "https://example.com/buy-to-let-yield-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Investment Growth Calculator",
+     "url": "https://example.com/investment-growth-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "EMI Calculator for Personal & Car Loans",
+     "url": "https://example.com/emi-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Step-up SIP Calculator",
+     "url": "https://example.com/step-up-sip-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Car Depreciation & True Cost of Ownership Calculator",
+     "url": "https://example.com/car-depreciation-calculator.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "Savings Goal Tracker",
+     "url": "https://example.com/savings-goal-tracker.html"
+    }
+   ]
+  }
+ ]
+}</script>
+<style>
+  :root{
+    --paper:#E7EBEE;
+    --surface:#FFFFFF;
+    --surface-2:#F4F6F7;
+    --ink:#14232B;
+    --muted:#5C6D77;
+    --faint:#8A99A1;
+    --line:#D2DADE;
+    --pine:#0F5C4A;
+    --pine-soft:#E2EFEA;
+    --amber:#B85C24;
+    --amber-soft:#F6E7DC;
+    --shadow:0 1px 2px rgba(20,35,43,.05),0 8px 30px rgba(20,35,43,.06);
+    --r:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.5;
+    padding:clamp(16px,4vw,48px);
+    min-height:100vh;
+  }
+  .wrap{max-width:1040px;margin:0 auto}
+
+  /* header */
+  header{margin-bottom:26px}
+  .brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .mark{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800;font-size:clamp(30px,5vw,46px);
+    letter-spacing:-.03em;line-height:1;
+  }
+  .mark em{font-style:normal;color:var(--pine)}
+  .tagline{color:var(--muted);font-size:14px;max-width:52ch;margin-top:10px}
+  .tagline b{color:var(--ink);font-weight:600}
+
+  /* controls row */
+  .toprow{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:20px}
+  .tabs{display:flex;gap:4px;background:var(--surface);padding:5px;border-radius:12px;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .tab{
+    font:inherit;font-weight:600;font-size:14px;color:var(--muted);
+    background:none;border:none;padding:9px 16px;border-radius:8px;cursor:pointer;
+    transition:all .16s ease;white-space:nowrap;
+  }
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{background:var(--pine);color:#fff}
+  .tab:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+
+  .cur{display:flex;gap:3px;background:var(--surface);padding:4px;border-radius:10px;border:1px solid var(--line)}
+  .cur button{
+    font:inherit;font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:15px;
+    width:34px;height:30px;border:none;background:none;border-radius:6px;cursor:pointer;color:var(--muted);
+  }
+  .cur button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .cur button:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+  .cur.per button{width:auto;min-width:40px;padding:0 11px;font-size:13px}
+
+  /* layout */
+  .curwrap{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:3px}
+  .curwrap select{border:none;background:transparent;font-family:'Inter',sans-serif;font-size:13px;font-weight:600;color:var(--ink);padding:7px 30px 7px 10px;min-width:172px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%235C6D77' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;appearance:none;-webkit-appearance:none;cursor:pointer}
+  .curwrap select:focus{outline:none;box-shadow:none}
+  .curwrap:focus-within{border-color:var(--pine);box-shadow:0 0 0 3px var(--pine-soft)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  .ref{margin-top:28px}
+  .ref-head{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(20px,3.4vw,28px);letter-spacing:-.02em;margin-bottom:6px}
+  .ref-sub{color:var(--muted);font-size:14px;max-width:66ch;margin-bottom:18px}
+  details.fx{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);margin-bottom:10px;overflow:hidden}
+  details.fx summary{
+    cursor:pointer;list-style:none;padding:15px 20px;font-weight:600;font-size:15px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  details.fx summary::-webkit-details-marker{display:none}
+  details.fx summary::after{content:"+";font-family:'IBM Plex Mono',monospace;color:var(--faint);font-size:18px;font-weight:500}
+  details.fx[open] summary::after{content:"−"}
+  details.fx summary:hover{background:var(--surface-2)}
+  details.fx summary:focus-visible{outline:2px solid var(--pine);outline-offset:-2px}
+  .fx-body{padding:2px 20px 20px;border-top:1px solid var(--line)}
+  .fx-tag{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--pine);background:var(--pine-soft);padding:3px 8px;border-radius:5px;font-weight:600;white-space:nowrap}
+  .eq{
+    font-family:'IBM Plex Mono',monospace;font-size:15px;color:var(--ink);
+    background:var(--surface-2);border:1px solid var(--line);border-left:3px solid var(--pine);
+    border-radius:8px;padding:14px 16px;margin:14px 0;overflow-x:auto;white-space:nowrap;
+  }
+  .eq .num{color:var(--pine);font-weight:600}
+  .where{font-size:13.5px;color:var(--muted);line-height:1.75}
+  .where b{color:var(--ink);font-family:'IBM Plex Mono',monospace;font-weight:600}
+  .worked{background:var(--amber-soft);border-radius:8px;padding:12px 15px;margin-top:14px;font-size:13.5px;color:#7a3d16;line-height:1.7}
+  .worked b{font-family:'IBM Plex Mono',monospace}
+
+  /* info buttons + plain-English popovers */
+  .ihost{position:relative;display:inline-block}
+  button.i{
+    font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;line-height:1;
+    width:16px;height:16px;padding:0;border-radius:50%;cursor:pointer;
+    border:1px solid var(--line);background:var(--surface-2);color:var(--muted);
+    vertical-align:middle;margin-left:5px;transition:all .14s ease;
+  }
+  button.i:hover{background:var(--pine);color:#fff;border-color:var(--pine)}
+  button.i[aria-expanded="true"]{background:var(--pine);color:#fff;border-color:var(--pine)}
+  button.i:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+  .pop{
+    position:absolute;z-index:60;top:calc(100% + 8px);left:0;width:min(280px,72vw);
+    background:var(--ink);color:#EDF1F3;font-family:'Inter',sans-serif;font-size:13px;
+    font-weight:400;line-height:1.6;letter-spacing:0;text-transform:none;
+    padding:12px 14px;border-radius:10px;box-shadow:0 10px 34px rgba(20,35,43,.26);
+  }
+  .pop::before{content:"";position:absolute;top:-5px;left:14px;width:10px;height:10px;background:var(--ink);transform:rotate(45deg)}
+  .pop.right{left:auto;right:0}
+  .pop.right::before{left:auto;right:14px}
+  .pop b{color:#fff;font-weight:600}
+  .row .ihost .pop{font-size:12.5px}
+
+  .glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;padding:6px}
+  .gl-item{padding:14px 18px;border-radius:9px}
+  .gl-item:nth-child(odd){background:var(--surface-2)}
+  .glossary dt{font-weight:700;font-size:14.5px;color:var(--ink);margin-bottom:5px}
+  .glossary dd{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
+  .glossary dd b{color:var(--ink);font-weight:600}
+
+  .btn-primary{width:100%;margin-top:10px;font:inherit;font-weight:600;font-size:14px;color:#fff;background:var(--pine);border:none;border-radius:10px;padding:12px;cursor:pointer;transition:opacity .15s}
+  .btn-primary:hover{opacity:.9}
+  .btn-primary:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+  .btn-ghost{font:inherit;font-size:12.5px;font-weight:600;color:var(--muted);background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+  .btn-ghost:hover{color:var(--amber);border-color:var(--amber)}
+  .progress{height:10px;background:var(--surface-2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+  .progress-bar{height:100%;width:0;background:var(--pine);border-radius:99px;transition:width .45s cubic-bezier(.4,0,.2,1)}
+  .entries{display:flex;flex-direction:column;gap:6px;max-height:280px;overflow-y:auto}
+  .entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;background:var(--surface-2);border-radius:9px;font-size:14px}
+  .entry .ed{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--faint)}
+  .entry .ev{font-family:'IBM Plex Mono',monospace;font-weight:600;margin-left:auto}
+  .entry button{background:none;border:none;color:var(--faint);cursor:pointer;font-size:16px;line-height:1;padding:2px 6px;border-radius:5px}
+  .entry button:hover{color:var(--amber);background:var(--amber-soft)}
+  .empty{padding:26px;text-align:center;color:var(--faint);font-size:13.5px}
+
+  .tool-h{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(19px,3vw,25px);letter-spacing:-.02em;margin-bottom:6px;color:var(--ink)}
+  .tool-intro{color:var(--muted);font-size:14px;line-height:1.6;max-width:74ch;margin-bottom:16px}
+
+  a.tab{text-decoration:none;display:inline-block}
+  a.tab.on{background:var(--pine);color:#fff}
+  .mark-link{text-decoration:none}
+  .mark-sm{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:15px;letter-spacing:-.02em;color:var(--muted)}
+  .mark-sm em{font-style:normal;color:var(--pine)}
+  .rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+  .rel-card{display:flex;flex-direction:column;gap:5px;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);text-decoration:none;transition:border-color .15s,transform .15s}
+  .rel-card:hover{border-color:var(--pine);transform:translateY(-2px)}
+  .rel-card b{font-size:15px;color:var(--ink);font-weight:700}
+  .rel-card span{font-size:13px;color:var(--muted);line-height:1.55}
+  header .tabs{flex-wrap:wrap}
+
+  /* ---- site header / breadcrumbs / home ---- */
+  .sitebar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .home{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+  .home .logo{width:30px;height:30px;border-radius:8px;background:var(--pine);color:#fff;display:grid;place-items:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:16px;flex:none}
+  .home .wordmark{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:17px;letter-spacing:-.02em;color:var(--ink)}
+  .home .wordmark em{font-style:normal;color:var(--pine)}
+  .home:hover .wordmark{color:var(--pine)}
+  .sitebar nav a{font-size:13.5px;font-weight:600;color:var(--muted);text-decoration:none;margin-left:16px}
+  .sitebar nav a:hover{color:var(--pine)}
+  .crumbs{font-size:12.5px;color:var(--faint);margin-bottom:12px}
+  .crumbs a{color:var(--muted);text-decoration:none}
+  .crumbs a:hover{color:var(--pine);text-decoration:underline}
+  .crumbs span{margin:0 7px;opacity:.6}
+
+  /* ---- homepage hero + groups ---- */
+  .hero{padding:8px 0 26px}
+  .hero h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(32px,6vw,54px);letter-spacing:-.035em;line-height:1.04;margin-bottom:14px;max-width:16ch}
+  .hero h1 em{font-style:normal;color:var(--pine)}
+  .hero p{font-size:clamp(15px,2vw,17px);color:var(--muted);max-width:60ch;line-height:1.6}
+  .trust{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+  .chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--pine);background:var(--pine-soft);padding:7px 12px;border-radius:99px}
+  .group{margin-bottom:26px}
+  .group-h{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:12px}
+  .rel-card .go{font-size:12.5px;font-weight:700;color:var(--pine);margin-top:4px}
+
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;margin-top:20px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+  .card-pad{padding:clamp(18px,3vw,26px)}
+
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:16px}
+
+  /* inputs */
+  .field{margin-bottom:16px}
+  .field:last-child{margin-bottom:0}
+  .field label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:7px}
+  .field .hint{font-weight:400;color:var(--faint)}
+  .inp{position:relative;display:flex;align-items:center}
+  .inp .sym{position:absolute;left:14px;font-family:'IBM Plex Mono',monospace;font-size:15px;color:var(--faint);pointer-events:none}
+  .inp .suf{position:absolute;right:14px;font-family:'IBM Plex Mono',monospace;font-size:14px;color:var(--faint);pointer-events:none}
+  input[type=number],select{
+    width:100%;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500;color:var(--ink);
+    background:var(--surface-2);border:1px solid var(--line);border-radius:10px;
+    padding:12px 14px;transition:border-color .15s,box-shadow .15s;
+    -moz-appearance:textfield;
+  }
+  input.pad-l{padding-left:30px}
+  input.pad-r{padding-right:38px}
+  select{cursor:pointer;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%235C6D77' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;appearance:none;-webkit-appearance:none}
+  input:focus,select:focus{outline:none;border-color:var(--pine);box-shadow:0 0 0 3px var(--pine-soft)}
+  input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+  .seg{display:flex;gap:4px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:4px}
+  .seg button{flex:1;font:inherit;font-weight:600;font-size:13px;color:var(--muted);background:none;border:none;padding:8px;border-radius:7px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+  .seg button:focus-visible{outline:2px solid var(--pine);outline-offset:1px}
+
+  /* results */
+  .headline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+  .headline .big{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:clamp(30px,6vw,44px);letter-spacing:-.02em;line-height:1}
+  .headline .per{color:var(--muted);font-size:14px;font-weight:500}
+  .headline .lab{font-size:12px;color:var(--faint);font-family:'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;width:100%}
+
+  .rows{display:flex;flex-direction:column;gap:2px}
+  .row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line);gap:12px}
+  .row:last-child{border-bottom:none}
+  .row .k{font-size:14px;color:var(--muted)}
+  .row .v{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:16px;text-align:right;white-space:nowrap}
+  .row.accent .v{color:var(--pine)}
+  .row.warn .v{color:var(--amber)}
+  .row.big-row{padding:14px 16px;margin-top:6px;background:var(--pine-soft);border-radius:10px;border-bottom:none}
+  .row.big-row .k{font-weight:600;color:var(--pine)}
+  .row.big-row .v{color:var(--pine);font-size:18px}
+  .row.warn-row{background:var(--amber-soft)}
+  .row.warn-row .k{color:var(--amber)}
+  .row.warn-row .v{color:var(--amber)}
+
+  /* chart */
+  .chart-card{margin-top:20px}
+  .chart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;flex-wrap:wrap;gap:8px}
+  .chart-title{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em}
+  .legend{display:flex;gap:16px;font-size:12px;color:var(--muted)}
+  .legend span{display:flex;align-items:center;gap:6px}
+  .swatch{width:12px;height:3px;border-radius:2px;display:inline-block}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .axlab{font-family:'IBM Plex Mono',monospace;font-size:10px;fill:var(--faint)}
+
+  .note{font-size:12px;color:var(--faint);margin-top:18px;line-height:1.6}
+  footer{margin-top:28px;text-align:center;font-size:12px;color:var(--faint)}
+  .hidden{display:none}
+</style></head>
+<body><div class="wrap">
+<div class="sitebar">
+<a class="home" href="index.html" aria-label="The Money Maths — home"><span class="logo" aria-hidden="true">M</span><span class="wordmark">The Money<em> Maths</em></span></a>
+<nav aria-label="Site"><a href="glossary.html">Glossary</a><a href="#about">About</a></nav></div>
+<header class="hero">
+<h1>Finance calculators that <em>show their working</em>.</h1>
+<p>Eight tools for the money maths most people guess at — what a mortgage really costs, what overpaying saves, what a car loses in value, and whether you will actually hit your savings goal. Every formula is printed on the page and every term explained in plain English.</p>
+<div class="trust">
+  <span class="chip">Free, no sign-up</span>
+  <span class="chip">No adverts or affiliate links</span>
+  <span class="chip">Nothing leaves your browser</span>
+  <span class="chip">47 currencies</span>
+</div>
+</header>
+<main><div class="group"><div class="group-h">Borrowing</div><div class="rel-grid"><a class="rel-card" href="mortgage-repayment-calculator.html"><b>Mortgage Repayment Calculator</b><span>Work out your monthly mortgage payment, total interest over the term and loan-to-value ratio. Shows the formula and a worked example. 47 currencies.</span><span class="go">Open calculator &rarr;</span></a><a class="rel-card" href="mortgage-overpayment-calculator.html"><b>Mortgage Overpayment Calculator</b><span>See how much interest you save and how many years you cut off your mortgage by overpaying each month. Free, shows the maths, no sign-up.</span><span class="go">Open calculator &rarr;</span></a><a class="rel-card" href="emi-calculator.html"><b>EMI Calculator for Personal & Car Loans</b><span>Calculate the equated monthly instalment on a personal or car loan, total interest, and what it costs as a percentage of the amount borrowed.</span><span class="go">Open calculator &rarr;</span></a></div></div><div class="group"><div class="group-h">Investing & saving</div><div class="rel-grid"><a class="rel-card" href="investment-growth-calculator.html"><b>Investment Growth Calculator</b><span>Project what regular investing could grow into as a range of outcomes, not one smooth line. 1,500 simulations show your odds of hitting a target.</span><span class="go">Open calculator &rarr;</span></a><a class="rel-card" href="step-up-sip-calculator.html"><b>Step-up SIP Calculator</b><span>Work out what a monthly investment grows into when you raise it each year with pay rises, compared with keeping the amount flat.</span><span class="go">Open calculator &rarr;</span></a><a class="rel-card" href="savings-goal-tracker.html"><b>Savings Goal Tracker</b><span>Set a savings target and date, log contributions as you make them, and see whether your pace is on track. Saved privately in your own browser.</span><span class="go">Open calculator &rarr;</span></a></div></div><div class="group"><div class="group-h">Property & assets</div><div class="rel-grid"><a class="rel-card" href="buy-to-let-yield-calculator.html"><b>Buy-to-Let Rental Yield Calculator</b><span>Calculate gross yield, net yield, monthly cash flow and cash-on-cash return on a rental property. Compare interest-only against repayment financing.</span><span class="go">Open calculator &rarr;</span></a><a class="rel-card" href="car-depreciation-calculator.html"><b>Car Depreciation & True Cost of Ownership Calculator</b><span>Find what your car will be worth in 5 years and what owning it really costs per month once depreciation and running costs are combined.</span><span class="go">Open calculator &rarr;</span></a></div></div>
+<section class="ref"><h2 class="ref-head">Not sure where to start?</h2>
+<p class="ref-sub">If you are weighing up a purchase, the <a href="car-depreciation-calculator.html">depreciation calculator</a> is the one people find most surprising — it shows the cost that never arrives as a bill. If you are saving toward something, start with the <a href="savings-goal-tracker.html">goal tracker</a>, the only tool here that remembers your progress. Unfamiliar with a term? The <a href="glossary.html">glossary</a> explains all 55 of them without jargon.</p>
+</section></main>
+<section class="ref" id="about" aria-labelledby="ab-h">
+    <h2 class="ref-head" id="ab-h">About these calculators</h2>
+    <p class="ref-sub">How the numbers are produced, what they are not, and where to get regulated advice.</p>
+    <div class="card card-pad" style="margin-bottom:10px">
+      <h3 class="chart-title" style="margin-bottom:10px">How the numbers are produced</h3>
+      <p class="where">
+        Every figure comes from a published formula shown openly in the <a href="#formulas">How the maths works</a> section, alongside a worked example built from your own inputs. Nothing is estimated, weighted or adjusted behind the scenes.<br><br>
+        The calculations run entirely in your browser. No data is sent anywhere, nothing is stored, no accounts, no tracking, no adverts, and no affiliate links to mortgage or insurance products. Nobody pays to appear here, so there is no incentive to nudge a result in any direction.<br><br>
+        Default rates and depreciation curves are typical illustrative figures, not live market data. The tool does not fetch interest rates, house prices, exchange rates or resale values from anywhere.
+      </p>
+    </div>
+
+    <div class="card card-pad" style="margin-bottom:10px">
+      <h3 class="chart-title" style="margin-bottom:10px">Limitations — read before relying on this</h3>
+      <p class="where">
+        These are estimating tools for comparing options, not a substitute for professional advice. In particular:<br><br>
+        · Figures exclude fees, stamp duty, early repayment charges, tax, void periods, maintenance and inflation.<br>
+        · Rates are assumed fixed for the whole term; in reality fixed periods end and you revert or remortgage.<br>
+        · Investment simulations assume future variability resembles the past — which markets regularly break. They show modelled uncertainty, not a forecast.<br>
+        · Depreciation curves are typical patterns, not valuations. Real resale depends on mileage, condition, spec and demand.<br>
+        · Changing currency relabels figures; it does not convert them.<br><br>
+        For a decision that matters, speak to a qualified mortgage broker, accountant or FCA-regulated financial adviser. <b>Nothing here is financial advice.</b>
+      </p>
+    </div>
+
+    <div class="card card-pad">
+      <h3 class="chart-title" style="margin-bottom:10px">Sources & further reading</h3>
+      <p class="where">
+        For impartial, regulated guidance in the UK:<br>
+        · <a href="https://www.moneyhelper.org.uk/en/homes/buying-a-home/mortgage-calculator" rel="nofollow noopener" target="_blank">MoneyHelper</a> — the government-backed free money guidance service<br>
+        · <a href="https://www.moneysavingexpert.com/mortgages/" rel="nofollow noopener" target="_blank">MoneySavingExpert</a> — mortgage guides and comparison tools<br>
+        · <a href="https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate" rel="nofollow noopener" target="_blank">Bank of England</a> — current Bank Rate<br>
+        · <a href="https://www.gov.uk/stamp-duty-land-tax" rel="nofollow noopener" target="_blank">GOV.UK</a> — Stamp Duty Land Tax<br>
+        · <a href="https://www.fca.org.uk/consumers" rel="nofollow noopener" target="_blank">FCA</a> — checking an adviser is regulated<br><br>
+        The amortisation, yield and depreciation formulas used here are standard published finance formulas, not proprietary methods — you are encouraged to check them against any other source.
+      </p>
+    </div>
+  </section>
+<footer><p><a href="glossary.html">Glossary</a></p>Estimates only · Not financial advice</footer>
+</div></body></html>
